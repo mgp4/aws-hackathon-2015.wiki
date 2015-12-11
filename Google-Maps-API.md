@@ -3,6 +3,7 @@ https://developers.google.com/maps/get-started/
 * Heatmapa
 
 https://developers.google.com/maps/documentation/javascript/heatmaplayer
+demo: https://developers.google.com/maps/documentation/javascript/examples/layer-heatmap
 
 * Další použitelné funkce:
 

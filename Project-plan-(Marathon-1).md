@@ -2,3 +2,17 @@ Areas of interest:
 * colouring (google?) map -> input: gps + intensity output: map with heat
 * getting population date -> input: gps output: number of people there/around
 * getting traffic lines data -> input: our zip from bileto; output: somehow put together traffic lines with gps, where they go and how often (~how many people max. transported weekly)
+
+Phase 1:
+* decide aws technology we want to use (lamda or whatever)
+
+Phase 2:
+* get some basic set of data in every area (and ability to colour map)
+* create prototype/demo = something that heats the map
+
+Phase 3:
+* think about scaling and how to make it "big"
+* make it happen
+
+Phase 4:
+* fun with different scenarios (bars, escort, ...)

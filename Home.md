@@ -1,5 +1,8 @@
 # Rockaway AWS Hackaton 2015 @ Ostrava
 
+## Project plan
+* [Project plan](https://github.com/mgp4/aws-hackathon-2015/wiki/Project-plan-%28Marathon-1%29)
+
 ## Team
 * [Jan Richter](https://github.com/dzejar)
 * [Stanislav Židek](https://github.com/ep69)

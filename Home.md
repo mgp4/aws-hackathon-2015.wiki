@@ -6,6 +6,10 @@
 * [Ondřej Garncarz](https://github.com/garncarz)
 * [Petr Holášek](https://github.com/pholasek)
 
+## Location
+* Venue: [Impact Hub Ostrava](http://hubostrava.cz)
+* Address: Sokolská třída 1263/24, 702 00 Ostrava ([mapa](https://www.google.com/maps?q=Sokolsk%C3%A1+t%C5%99%C3%ADda+1263/24+702+00+Ostrava&um=1&ie=UTF-8&sa=X&ved=0ahUKEwiHkMututPJAhVD2Q4KHUCLC-UQ_AUIBygB))
+
 ## Links
 
 * Kickoff video (https://vimeo.com/148127228)

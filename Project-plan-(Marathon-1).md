@@ -16,3 +16,6 @@ Phase 3:
 
 Phase 4:
 * fun with different scenarios (bars, escort, ...)
+* play around with another ideas
+  * fine tune capacity of traffic means
+  * ...

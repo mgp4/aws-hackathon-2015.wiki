@@ -10,6 +10,7 @@ Phase 1: :white_check_mark:
 
 Phase 2: :runner: 
 * get some basic set of data in every area (and ability to colour map)
+* set up whole infrastructure - s3, jaws, cloudfront
 * create prototype/demo = something that heats the map
 
 Phase 3:

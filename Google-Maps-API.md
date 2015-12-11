@@ -1,10 +1,10 @@
 https://developers.google.com/maps/get-started/
 
-Kreslení do mapy:
+* Heatmapa
 
-https://developers.google.com/maps/documentation/javascript/
+https://developers.google.com/maps/documentation/javascript/heatmaplayer
 
-Další použitelné funkce:
+* Další použitelné funkce:
 
 https://developers.google.com/maps/documentation/distance-matrix/
 - výpočet času cesty

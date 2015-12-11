@@ -2,6 +2,7 @@ https://developers.google.com/maps/get-started/
 
 Kreslení do mapy:
 
+https://developers.google.com/maps/documentation/javascript/
 
 Další použitelné funkce:
 

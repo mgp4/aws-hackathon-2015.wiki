@@ -3,6 +3,7 @@ https://developers.google.com/maps/get-started/
 * Heatmapa
 
 https://developers.google.com/maps/documentation/javascript/heatmaplayer
+https://developers.google.com/maps/documentation/javascript/reference#HeatmapLayerOptions
 
 demo: https://developers.google.com/maps/documentation/javascript/examples/layer-heatmap
 
